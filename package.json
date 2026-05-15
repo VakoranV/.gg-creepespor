@@ -1,0 +1,23 @@
+{
+  "name": "creep-invite-bot",
+  "version": "1.0.0",
+  "description": "Minimal Discord invite display bot.",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js",
+    "pm2:start": "pm2 start ecosystem.config.cjs",
+    "pm2:restart": "pm2 restart creep-invite-bot",
+    "pm2:logs": "pm2 logs creep-invite-bot",
+    "pm2:stop": "pm2 stop creep-invite-bot"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^16.6.1"
+  }
+}
+
