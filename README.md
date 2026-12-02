@@ -1,31 +1,21 @@
 # CREEP Invite Bot
 
-Komut kullanmayan, sadece davet kodunu ve sunucudaki yaklasik aktif kisi sayisini gosteren mini bot.
+English: A small Discord bot with no commands. It shows an invite code and a rough count of people online. Node.js 22 and Discord.js 14.
 
-## Kurulum
+Komut kullanmayan mini bot. Durum satırında davet kodunu ve sunucudaki yaklaşık aktif kişi sayısını gösterir.
 
-```powershell
+## Çalıştırma
+
+```bash
 npm install
-Copy-Item .env.example .env
-notepad .env
+cp .env.example .env
 npm start
 ```
 
-`.env`:
+`.env` içinde bot tokeni, sunucu ID'si ve davet kodu olur. Bu dosya git'e girmez.
 
-```env
-DISCORD_TOKEN=BOT_TOKENI
-GUILD_ID=SUNUCU_ID
-INVITE_CODE=davet-kodu
-BOT_NICKNAME=davet-kodu
-UPDATE_INTERVAL_SECONDS=60
-```
+Bot komut kaydetmez ve komut dinlemez. pm2 için `ecosystem.config.cjs` duruyor: `npm run pm2:start`.
 
-Botun activity satiri ornek olarak sunu gosterir:
+## Lisans
 
-```text
-42 aktif | 310 uye | discord.gg/davet-kodu
-```
-
-Bot komut kaydetmez ve komut dinlemez.
-
+MIT. Metin `LICENSE` dosyasında.
